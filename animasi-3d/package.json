@@ -1,0 +1,14 @@
+{
+  "name": "animasi-3d",
+  "private": true,
+  "type": "module",
+  "description": "Example anatomy film: why doesn't a 200,000-ton steel ship sink?",
+  "scripts": {
+    "keys": "node keys.mjs",
+    "timeline": "node voice/provisional.mjs && node film/timeline.mjs",
+    "build": "node film/timeline.mjs && node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  }
+}

@@ -1,0 +1,1526 @@
+{
+ "narration": {
+  "file": "voice/vo-full.wav",
+  "at": 0.25
+ },
+ "duration": 50.6,
+ "fps": 30,
+ "beats": [
+  {
+   "id": "b0",
+   "file": "voice/vo-full.wav",
+   "at": 0.25,
+   "speechStart": 0.25,
+   "speechEnd": 2.3,
+   "words": [
+    {
+     "text": "200,000",
+     "start": 0.25,
+     "end": 0.574,
+     "group": 0
+    },
+    {
+     "text": "tons",
+     "start": 0.574,
+     "end": 0.829,
+     "group": 0
+    },
+    {
+     "text": "of",
+     "start": 0.829,
+     "end": 1.013,
+     "group": 0
+    },
+    {
+     "text": "steel…",
+     "start": 1.013,
+     "end": 1.302,
+     "group": 0
+    },
+    {
+     "text": "and",
+     "start": 1.572,
+     "end": 1.791,
+     "group": 1
+    },
+    {
+     "text": "it",
+     "start": 1.791,
+     "end": 1.976,
+     "group": 1
+    },
+    {
+     "text": "floats.",
+     "start": 1.976,
+     "end": 2.3,
+     "group": 1
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "file": "voice/vo-full.wav",
+   "at": 2.4,
+   "speechStart": 2.4,
+   "speechEnd": 4.1,
+   "words": [
+    {
+     "text": "Steel",
+     "start": 2.4,
+     "end": 2.574,
+     "group": 0
+    },
+    {
+     "text": "sinks.",
+     "start": 2.574,
+     "end": 2.748,
+     "group": 0
+    },
+    {
+     "text": "So",
+     "start": 3.018,
+     "end": 3.129,
+     "group": 1
+    },
+    {
+     "text": "how?",
+     "start": 3.129,
+     "end": 3.261,
+     "group": 1
+    },
+    {
+     "text": "Let's",
+     "start": 3.531,
+     "end": 3.683,
+     "group": 2
+    },
+    {
+     "text": "cut",
+     "start": 3.683,
+     "end": 3.815,
+     "group": 2
+    },
+    {
+     "text": "one",
+     "start": 3.815,
+     "end": 3.947,
+     "group": 2
+    },
+    {
+     "text": "open.",
+     "start": 3.947,
+     "end": 4.1,
+     "group": 2
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "file": "voice/vo-full.wav",
+   "at": 4.25,
+   "speechStart": 4.25,
+   "speechEnd": 8.5,
+   "words": [
+    {
+     "text": "Drop",
+     "start": 4.25,
+     "end": 4.545,
+     "group": 0
+    },
+    {
+     "text": "a",
+     "start": 4.545,
+     "end": 4.718,
+     "group": 0
+    },
+    {
+     "text": "steel",
+     "start": 4.718,
+     "end": 5.053,
+     "group": 0
+    },
+    {
+     "text": "cube",
+     "start": 5.053,
+     "end": 5.348,
+     "group": 0
+    },
+    {
+     "text": "in",
+     "start": 5.348,
+     "end": 5.562,
+     "group": 0
+    },
+    {
+     "text": "water:",
+     "start": 5.562,
+     "end": 5.897,
+     "group": 0
+    },
+    {
+     "text": "gone.",
+     "start": 6.167,
+     "end": 6.462,
+     "group": 1
+    },
+    {
+     "text": "Steel",
+     "start": 6.732,
+     "end": 7.067,
+     "group": 2
+    },
+    {
+     "text": "is",
+     "start": 7.067,
+     "end": 7.281,
+     "group": 2
+    },
+    {
+     "text": "8×",
+     "start": 7.281,
+     "end": 7.454,
+     "group": 2
+    },
+    {
+     "text": "heavier",
+     "start": 7.454,
+     "end": 7.87,
+     "group": 2
+    },
+    {
+     "text": "than",
+     "start": 7.87,
+     "end": 8.165,
+     "group": 2
+    },
+    {
+     "text": "water.",
+     "start": 8.165,
+     "end": 8.5,
+     "group": 2
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "file": "voice/vo-full.wav",
+   "at": 8.65,
+   "speechStart": 8.65,
+   "speechEnd": 15.7,
+   "words": [
+    {
+     "text": "Crush",
+     "start": 8.65,
+     "end": 9.15,
+     "group": 0
+    },
+    {
+     "text": "this",
+     "start": 9.15,
+     "end": 9.589,
+     "group": 0
+    },
+    {
+     "text": "whole",
+     "start": 9.589,
+     "end": 10.089,
+     "group": 0
+    },
+    {
+     "text": "ship",
+     "start": 10.089,
+     "end": 10.528,
+     "group": 0
+    },
+    {
+     "text": "into",
+     "start": 10.528,
+     "end": 10.967,
+     "group": 1
+    },
+    {
+     "text": "one",
+     "start": 10.967,
+     "end": 11.346,
+     "group": 1
+    },
+    {
+     "text": "solid",
+     "start": 11.346,
+     "end": 11.846,
+     "group": 1
+    },
+    {
+     "text": "block,",
+     "start": 11.846,
+     "end": 12.345,
+     "group": 1
+    },
+    {
+     "text": "same",
+     "start": 12.515,
+     "end": 12.955,
+     "group": 2
+    },
+    {
+     "text": "200,000",
+     "start": 12.955,
+     "end": 13.515,
+     "group": 2
+    },
+    {
+     "text": "tons,",
+     "start": 13.515,
+     "end": 13.954,
+     "group": 2
+    },
+    {
+     "text": "and",
+     "start": 14.124,
+     "end": 14.503,
+     "group": 3
+    },
+    {
+     "text": "down",
+     "start": 14.503,
+     "end": 14.942,
+     "group": 3
+    },
+    {
+     "text": "it",
+     "start": 14.942,
+     "end": 15.261,
+     "group": 3
+    },
+    {
+     "text": "goes.",
+     "start": 15.261,
+     "end": 15.7,
+     "group": 3
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "file": "voice/vo-full.wav",
+   "at": 15.85,
+   "speechStart": 15.85,
+   "speechEnd": 18.3,
+   "words": [
+    {
+     "text": "So",
+     "start": 15.85,
+     "end": 15.948,
+     "group": 0
+    },
+    {
+     "text": "the",
+     "start": 15.948,
+     "end": 16.064,
+     "group": 0
+    },
+    {
+     "text": "trick",
+     "start": 16.064,
+     "end": 16.217,
+     "group": 0
+    },
+    {
+     "text": "isn't",
+     "start": 16.217,
+     "end": 16.352,
+     "group": 0
+    },
+    {
+     "text": "the",
+     "start": 16.352,
+     "end": 16.468,
+     "group": 0
+    },
+    {
+     "text": "steel.",
+     "start": 16.468,
+     "end": 16.621,
+     "group": 0
+    },
+    {
+     "text": "It's",
+     "start": 16.891,
+     "end": 17.008,
+     "group": 1
+    },
+    {
+     "text": "the",
+     "start": 17.008,
+     "end": 17.124,
+     "group": 1
+    },
+    {
+     "text": "air:",
+     "start": 17.124,
+     "end": 17.24,
+     "group": 1
+    },
+    {
+     "text": "spread",
+     "start": 17.51,
+     "end": 17.682,
+     "group": 2
+    },
+    {
+     "text": "it",
+     "start": 17.682,
+     "end": 17.78,
+     "group": 2
+    },
+    {
+     "text": "into",
+     "start": 17.78,
+     "end": 17.914,
+     "group": 2
+    },
+    {
+     "text": "a",
+     "start": 17.914,
+     "end": 17.993,
+     "group": 2
+    },
+    {
+     "text": "hollow",
+     "start": 17.993,
+     "end": 18.165,
+     "group": 2
+    },
+    {
+     "text": "hull…",
+     "start": 18.165,
+     "end": 18.3,
+     "group": 2
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "file": "voice/vo-full.wav",
+   "at": 18.45,
+   "speechStart": 18.45,
+   "speechEnd": 25.5,
+   "words": [
+    {
+     "text": "lower",
+     "start": 18.45,
+     "end": 18.787,
+     "group": 0
+    },
+    {
+     "text": "it",
+     "start": 18.787,
+     "end": 19.001,
+     "group": 0
+    },
+    {
+     "text": "in,",
+     "start": 19.001,
+     "end": 19.216,
+     "group": 0
+    },
+    {
+     "text": "and",
+     "start": 19.386,
+     "end": 19.641,
+     "group": 1
+    },
+    {
+     "text": "it",
+     "start": 19.641,
+     "end": 19.855,
+     "group": 1
+    },
+    {
+     "text": "shoves",
+     "start": 19.855,
+     "end": 20.233,
+     "group": 1
+    },
+    {
+     "text": "water",
+     "start": 20.233,
+     "end": 20.569,
+     "group": 1
+    },
+    {
+     "text": "out",
+     "start": 20.569,
+     "end": 20.825,
+     "group": 2
+    },
+    {
+     "text": "of",
+     "start": 20.825,
+     "end": 21.039,
+     "group": 2
+    },
+    {
+     "text": "the",
+     "start": 21.039,
+     "end": 21.294,
+     "group": 2
+    },
+    {
+     "text": "way.",
+     "start": 21.294,
+     "end": 21.55,
+     "group": 2
+    },
+    {
+     "text": "The",
+     "start": 21.82,
+     "end": 22.075,
+     "group": 3
+    },
+    {
+     "text": "water",
+     "start": 22.075,
+     "end": 22.411,
+     "group": 3
+    },
+    {
+     "text": "shoves",
+     "start": 22.411,
+     "end": 22.789,
+     "group": 3
+    },
+    {
+     "text": "back,",
+     "start": 22.789,
+     "end": 23.085,
+     "group": 3
+    },
+    {
+     "text": "as",
+     "start": 23.255,
+     "end": 23.469,
+     "group": 4
+    },
+    {
+     "text": "hard",
+     "start": 23.469,
+     "end": 23.765,
+     "group": 4
+    },
+    {
+     "text": "as",
+     "start": 23.765,
+     "end": 23.98,
+     "group": 4
+    },
+    {
+     "text": "the",
+     "start": 23.98,
+     "end": 24.235,
+     "group": 4
+    },
+    {
+     "text": "water",
+     "start": 24.235,
+     "end": 24.572,
+     "group": 5
+    },
+    {
+     "text": "it",
+     "start": 24.572,
+     "end": 24.786,
+     "group": 5
+    },
+    {
+     "text": "moved",
+     "start": 24.786,
+     "end": 25.123,
+     "group": 5
+    },
+    {
+     "text": "weighs.",
+     "start": 25.123,
+     "end": 25.5,
+     "group": 5
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "file": "voice/vo-full.wav",
+   "at": 25.65,
+   "speechStart": 25.65,
+   "speechEnd": 30.3,
+   "words": [
+    {
+     "text": "200,000",
+     "start": 25.65,
+     "end": 26.134,
+     "group": 0
+    },
+    {
+     "text": "tons",
+     "start": 26.134,
+     "end": 26.514,
+     "group": 0
+    },
+    {
+     "text": "moved…",
+     "start": 26.514,
+     "end": 26.946,
+     "group": 0
+    },
+    {
+     "text": "the",
+     "start": 27.216,
+     "end": 27.543,
+     "group": 1
+    },
+    {
+     "text": "push",
+     "start": 27.543,
+     "end": 27.923,
+     "group": 1
+    },
+    {
+     "text": "matches",
+     "start": 27.923,
+     "end": 28.459,
+     "group": 1
+    },
+    {
+     "text": "the",
+     "start": 28.459,
+     "end": 28.787,
+     "group": 1
+    },
+    {
+     "text": "weight…",
+     "start": 28.787,
+     "end": 29.271,
+     "group": 1
+    },
+    {
+     "text": "it",
+     "start": 29.541,
+     "end": 29.816,
+     "group": 2
+    },
+    {
+     "text": "floats.",
+     "start": 29.816,
+     "end": 30.3,
+     "group": 2
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "file": "voice/vo-full.wav",
+   "at": 30.45,
+   "speechStart": 30.45,
+   "speechEnd": 36.9,
+   "words": [
+    {
+     "text": "Load",
+     "start": 30.45,
+     "end": 30.84,
+     "group": 0
+    },
+    {
+     "text": "more",
+     "start": 30.84,
+     "end": 31.231,
+     "group": 0
+    },
+    {
+     "text": "cargo,",
+     "start": 31.231,
+     "end": 31.675,
+     "group": 0
+    },
+    {
+     "text": "it",
+     "start": 31.845,
+     "end": 32.128,
+     "group": 1
+    },
+    {
+     "text": "sits",
+     "start": 32.128,
+     "end": 32.518,
+     "group": 1
+    },
+    {
+     "text": "deeper,",
+     "start": 32.518,
+     "end": 33.016,
+     "group": 1
+    },
+    {
+     "text": "until",
+     "start": 33.186,
+     "end": 33.629,
+     "group": 2
+    },
+    {
+     "text": "the",
+     "start": 33.629,
+     "end": 33.966,
+     "group": 2
+    },
+    {
+     "text": "sea",
+     "start": 33.966,
+     "end": 34.303,
+     "group": 2
+    },
+    {
+     "text": "touches",
+     "start": 34.303,
+     "end": 34.854,
+     "group": 2
+    },
+    {
+     "text": "this",
+     "start": 34.854,
+     "end": 35.244,
+     "group": 2
+    },
+    {
+     "text": "mark:",
+     "start": 35.244,
+     "end": 35.635,
+     "group": 2
+    },
+    {
+     "text": "loading",
+     "start": 35.905,
+     "end": 36.456,
+     "group": 3
+    },
+    {
+     "text": "stops.",
+     "start": 36.456,
+     "end": 36.9,
+     "group": 3
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "file": "voice/vo-full.wav",
+   "at": 37.05,
+   "speechStart": 37.05,
+   "speechEnd": 44.3,
+   "words": [
+    {
+     "text": "Rip",
+     "start": 37.05,
+     "end": 37.454,
+     "group": 0
+    },
+    {
+     "text": "a",
+     "start": 37.454,
+     "end": 37.729,
+     "group": 0
+    },
+    {
+     "text": "hole?",
+     "start": 37.729,
+     "end": 38.198,
+     "group": 0
+    },
+    {
+     "text": "Steel",
+     "start": 38.468,
+     "end": 39,
+     "group": 1
+    },
+    {
+     "text": "walls",
+     "start": 39,
+     "end": 39.533,
+     "group": 1
+    },
+    {
+     "text": "seal",
+     "start": 39.533,
+     "end": 40.002,
+     "group": 1
+    },
+    {
+     "text": "one",
+     "start": 40.002,
+     "end": 40.406,
+     "group": 1
+    },
+    {
+     "text": "room,",
+     "start": 40.406,
+     "end": 40.874,
+     "group": 1
+    },
+    {
+     "text": "it",
+     "start": 41.044,
+     "end": 41.384,
+     "group": 2
+    },
+    {
+     "text": "floods,",
+     "start": 41.384,
+     "end": 41.981,
+     "group": 2
+    },
+    {
+     "text": "and",
+     "start": 42.151,
+     "end": 42.555,
+     "group": 3
+    },
+    {
+     "text": "the",
+     "start": 42.555,
+     "end": 42.959,
+     "group": 3
+    },
+    {
+     "text": "ship",
+     "start": 42.959,
+     "end": 43.428,
+     "group": 3
+    },
+    {
+     "text": "stays",
+     "start": 43.428,
+     "end": 43.96,
+     "group": 3
+    },
+    {
+     "text": "up.",
+     "start": 43.96,
+     "end": 44.3,
+     "group": 3
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "file": "voice/vo-full.wav",
+   "at": 44.45,
+   "speechStart": 44.45,
+   "speechEnd": 49.9,
+   "words": [
+    {
+     "text": "It's",
+     "start": 44.45,
+     "end": 44.695,
+     "group": 0
+    },
+    {
+     "text": "not",
+     "start": 44.695,
+     "end": 44.939,
+     "group": 0
+    },
+    {
+     "text": "about",
+     "start": 44.939,
+     "end": 45.262,
+     "group": 0
+    },
+    {
+     "text": "how",
+     "start": 45.262,
+     "end": 45.506,
+     "group": 0
+    },
+    {
+     "text": "heavy",
+     "start": 45.506,
+     "end": 45.829,
+     "group": 1
+    },
+    {
+     "text": "it",
+     "start": 45.829,
+     "end": 46.035,
+     "group": 1
+    },
+    {
+     "text": "is.",
+     "start": 46.035,
+     "end": 46.24,
+     "group": 1
+    },
+    {
+     "text": "It's",
+     "start": 46.51,
+     "end": 46.755,
+     "group": 2
+    },
+    {
+     "text": "how",
+     "start": 46.755,
+     "end": 47,
+     "group": 2
+    },
+    {
+     "text": "much",
+     "start": 47,
+     "end": 47.283,
+     "group": 2
+    },
+    {
+     "text": "ocean",
+     "start": 47.283,
+     "end": 47.606,
+     "group": 2
+    },
+    {
+     "text": "it",
+     "start": 47.606,
+     "end": 47.811,
+     "group": 3
+    },
+    {
+     "text": "pushes",
+     "start": 47.811,
+     "end": 48.173,
+     "group": 3
+    },
+    {
+     "text": "away…",
+     "start": 48.173,
+     "end": 48.457,
+     "group": 3
+    },
+    {
+     "text": "200,000",
+     "start": 48.727,
+     "end": 49.088,
+     "group": 4
+    },
+    {
+     "text": "tons",
+     "start": 49.088,
+     "end": 49.372,
+     "group": 4
+    },
+    {
+     "text": "of",
+     "start": 49.372,
+     "end": 49.577,
+     "group": 4
+    },
+    {
+     "text": "steel…",
+     "start": 49.577,
+     "end": 49.9,
+     "group": 4
+    }
+   ]
+  }
+ ],
+ "warp": [
+  {
+   "t": 0,
+   "v": 0
+  },
+  {
+   "t": 2.3,
+   "v": 2.3,
+   "ease": "linear"
+  },
+  {
+   "t": 2.4,
+   "v": 2.4,
+   "ease": "linear"
+  },
+  {
+   "t": 4.1,
+   "v": 4.1,
+   "ease": "linear"
+  },
+  {
+   "t": 4.25,
+   "v": 4.25,
+   "ease": "linear"
+  },
+  {
+   "t": 8.5,
+   "v": 8.5,
+   "ease": "linear"
+  },
+  {
+   "t": 8.65,
+   "v": 8.65,
+   "ease": "linear"
+  },
+  {
+   "t": 15.7,
+   "v": 15.7,
+   "ease": "linear"
+  },
+  {
+   "t": 15.85,
+   "v": 15.85,
+   "ease": "linear"
+  },
+  {
+   "t": 18.3,
+   "v": 18.3,
+   "ease": "linear"
+  },
+  {
+   "t": 18.45,
+   "v": 18.45,
+   "ease": "linear"
+  },
+  {
+   "t": 25.5,
+   "v": 25.5,
+   "ease": "linear"
+  },
+  {
+   "t": 25.65,
+   "v": 25.65,
+   "ease": "linear"
+  },
+  {
+   "t": 30.3,
+   "v": 30.3,
+   "ease": "linear"
+  },
+  {
+   "t": 30.45,
+   "v": 30.45,
+   "ease": "linear"
+  },
+  {
+   "t": 36.9,
+   "v": 36.9,
+   "ease": "linear"
+  },
+  {
+   "t": 37.05,
+   "v": 37.05,
+   "ease": "linear"
+  },
+  {
+   "t": 44.3,
+   "v": 44.3,
+   "ease": "linear"
+  },
+  {
+   "t": 44.45,
+   "v": 44.45,
+   "ease": "linear"
+  },
+  {
+   "t": 49.9,
+   "v": 49.9,
+   "ease": "linear"
+  },
+  {
+   "t": 50.6,
+   "v": 50.6,
+   "ease": "linear"
+  }
+ ],
+ "view": [
+  {
+   "t": 0,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  }
+ ],
+ "titles": [
+  {
+   "t": 0,
+   "text": "200,000 tons of *steel*"
+  },
+  {
+   "t": 2.4,
+   "text": "Steel *sinks*. So how?"
+  },
+  {
+   "t": 4.25,
+   "text": "Steel: *8×* heavier than water"
+  },
+  {
+   "t": 8.65,
+   "text": "Same steel, *one block*"
+  },
+  {
+   "t": 15.85,
+   "text": "The trick: *air*"
+  },
+  {
+   "t": 18.45,
+   "text": "The water pushes *back*"
+  },
+  {
+   "t": 25.65,
+   "text": "Push = *weight*"
+  },
+  {
+   "t": 30.45,
+   "text": "The *load line*"
+  },
+  {
+   "t": 37.05,
+   "text": "Sealed *rooms*"
+  },
+  {
+   "t": 44.45,
+   "text": "Push the *ocean* away"
+  },
+  {
+   "t": 50.2,
+   "text": "200,000 tons of *steel*"
+  }
+ ],
+ "modes": [
+  {
+   "t": 0,
+   "text": "BUILDING",
+   "kind": "warn"
+  },
+  {
+   "t": 2.4,
+   "text": "STEEL",
+   "kind": "idle"
+  },
+  {
+   "t": 6.167,
+   "text": "SINKS",
+   "kind": "hot"
+  },
+  {
+   "t": 15.85,
+   "text": "HOLLOW",
+   "kind": "ok"
+  },
+  {
+   "t": 18.45,
+   "text": "DISPLACING",
+   "kind": "warn"
+  },
+  {
+   "t": 29.816,
+   "text": "AFLOAT",
+   "kind": "ok"
+  },
+  {
+   "t": 30.45,
+   "text": "LOADING",
+   "kind": "warn"
+  },
+  {
+   "t": 36.456,
+   "text": "LOAD LINE",
+   "kind": "hot"
+  },
+  {
+   "t": 37.729,
+   "text": "FLOODING",
+   "kind": "hot"
+  },
+  {
+   "t": 43.96,
+   "text": "AFLOAT",
+   "kind": "ok"
+  },
+  {
+   "t": 44.45,
+   "text": "AT SEA",
+   "kind": "ok"
+  },
+  {
+   "t": 50.2,
+   "text": "BUILDING",
+   "kind": "warn"
+  }
+ ],
+ "stamps": [
+  {
+   "t": 6.167,
+   "size": 0.9,
+   "text": "GONE.",
+   "kind": "danger",
+   "x": 34,
+   "y": 34
+  },
+  {
+   "t": 14.503,
+   "size": 1.05,
+   "text": "SPLOOSH!",
+   "x": 36,
+   "y": 34
+  },
+  {
+   "t": 29.816,
+   "size": 1.1,
+   "text": "IT FLOATS!",
+   "x": 40,
+   "y": 34
+  },
+  {
+   "t": 36.456,
+   "size": 1,
+   "text": "STOP!",
+   "kind": "danger",
+   "x": 36,
+   "y": 34
+  },
+  {
+   "t": 43.96,
+   "size": 0.85,
+   "text": "STILL AFLOAT",
+   "x": 42,
+   "y": 34,
+   "dur": 1.2
+  }
+ ],
+ "tags": [
+  {
+   "t": 0,
+   "names": ""
+  },
+  {
+   "t": 5.053,
+   "names": "cube"
+  },
+  {
+   "t": 8.65,
+   "names": ""
+  },
+  {
+   "t": 11.846,
+   "names": "block"
+  },
+  {
+   "t": 15.85,
+   "names": ""
+  },
+  {
+   "t": 17.124,
+   "names": "air"
+  },
+  {
+   "t": 18.165,
+   "names": "air hull"
+  },
+  {
+   "t": 18.45,
+   "names": ""
+  },
+  {
+   "t": 22.789,
+   "names": "bottom"
+  },
+  {
+   "t": 25.65,
+   "names": ""
+  },
+  {
+   "t": 32.518,
+   "names": "pumps"
+  },
+  {
+   "t": 35.244,
+   "names": "mark"
+  },
+  {
+   "t": 37.056000000000004,
+   "names": ""
+  },
+  {
+   "t": 39,
+   "names": "bulkhead"
+  },
+  {
+   "t": 41.384,
+   "names": "flood"
+  },
+  {
+   "t": 43.96,
+   "names": ""
+  },
+  {
+   "t": 45.506,
+   "names": "engine"
+  },
+  {
+   "t": 47.283,
+   "names": ""
+  }
+ ],
+ "tagList": [
+  {
+   "name": "cube",
+   "label": "STEEL CUBE →"
+  },
+  {
+   "name": "block",
+   "label": "ONE STEEL BLOCK →"
+  },
+  {
+   "name": "air",
+   "label": "AIR →"
+  },
+  {
+   "name": "hull",
+   "label": "← HOLLOW HULL"
+  },
+  {
+   "name": "bottom",
+   "label": "DOUBLE BOTTOM →"
+  },
+  {
+   "name": "pumps",
+   "label": "BALLAST PUMPS →"
+  },
+  {
+   "name": "mark",
+   "label": "LOAD LINE →"
+  },
+  {
+   "name": "bulkhead",
+   "label": "BULKHEAD →"
+  },
+  {
+   "name": "flood",
+   "label": "FLOODED HOLD →"
+  },
+  {
+   "name": "engine",
+   "label": "MAIN ENGINE →"
+  }
+ ],
+ "punch": [
+  {
+   "t": 0,
+   "v": 0
+  },
+  {
+   "t": 6.147,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 6.202,
+   "v": 0.07,
+   "ease": "linear"
+  },
+  {
+   "t": 6.867,
+   "v": 0.023100000000000002
+  },
+  {
+   "t": 7.667,
+   "v": 0
+  },
+  {
+   "t": 14.483,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 14.538,
+   "v": 0.13,
+   "ease": "linear"
+  },
+  {
+   "t": 15.203,
+   "v": 0.0429
+  },
+  {
+   "t": 16.003,
+   "v": 0
+  },
+  {
+   "t": 29.796,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 29.851,
+   "v": 0.1,
+   "ease": "linear"
+  },
+  {
+   "t": 30.516,
+   "v": 0.033
+  },
+  {
+   "t": 31.316,
+   "v": 0
+  },
+  {
+   "t": 36.436,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 36.491,
+   "v": 0.09,
+   "ease": "linear"
+  },
+  {
+   "t": 37.156000000000006,
+   "v": 0.0297
+  },
+  {
+   "t": 37.708999999999996,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 37.763999999999996,
+   "v": 0.08,
+   "ease": "linear"
+  },
+  {
+   "t": 37.956,
+   "v": 0
+  },
+  {
+   "t": 38.429,
+   "v": 0.026400000000000003
+  },
+  {
+   "t": 39.229,
+   "v": 0
+  }
+ ],
+ "shake": [
+  {
+   "t": 6.167,
+   "a": 0.025,
+   "decay": 0.22
+  },
+  {
+   "t": 14.503,
+   "a": 0.04,
+   "decay": 0.24
+  },
+  {
+   "t": 29.816,
+   "a": 0.02,
+   "decay": 0.22
+  },
+  {
+   "t": 36.456,
+   "a": 0.03,
+   "decay": 0.22
+  },
+  {
+   "t": 37.729,
+   "a": 0.035,
+   "decay": 0.22
+  }
+ ],
+ "flash": [
+  {
+   "t": 0,
+   "v": 0
+  },
+  {
+   "t": 6.167,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 6.197,
+   "v": 0.8,
+   "ease": "linear"
+  },
+  {
+   "t": 6.567,
+   "v": 0
+  },
+  {
+   "t": 14.503,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 14.533,
+   "v": 1.3,
+   "ease": "linear"
+  },
+  {
+   "t": 14.903,
+   "v": 0
+  },
+  {
+   "t": 29.816,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 29.846,
+   "v": 1.1,
+   "ease": "linear"
+  },
+  {
+   "t": 30.215999999999998,
+   "v": 0
+  },
+  {
+   "t": 36.456,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 36.486000000000004,
+   "v": 0.9,
+   "ease": "linear"
+  },
+  {
+   "t": 36.856,
+   "v": 0
+  },
+  {
+   "t": 37.729,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 37.759,
+   "v": 0.7,
+   "ease": "linear"
+  },
+  {
+   "t": 38.129,
+   "v": 0
+  }
+ ],
+ "hud": [
+  {
+   "t": 0,
+   "v": 1
+  }
+ ],
+ "marks": {
+  "b0": 0.25,
+  "b1": 2.4,
+  "b2": 4.25,
+  "b3": 8.65,
+  "b4": 15.85,
+  "b5": 18.45,
+  "b6": 25.65,
+  "b7": 30.45,
+  "b8": 37.05,
+  "b9": 44.45
+ }
+}

@@ -1,0 +1,772 @@
+{
+ "b0": {
+  "file": "vo-full.wav",
+  "offset": 0,
+  "contiguous": true,
+  "provisional": true,
+  "words": [
+   {
+    "word": "200,000",
+    "start": 0,
+    "end": 0.324
+   },
+   {
+    "word": "tons",
+    "start": 0.324,
+    "end": 0.579
+   },
+   {
+    "word": "of",
+    "start": 0.579,
+    "end": 0.763
+   },
+   {
+    "word": "steel",
+    "start": 0.763,
+    "end": 1.052
+   },
+   {
+    "word": "and",
+    "start": 1.322,
+    "end": 1.541
+   },
+   {
+    "word": "it",
+    "start": 1.541,
+    "end": 1.726
+   },
+   {
+    "word": "floats",
+    "start": 1.726,
+    "end": 2.05
+   }
+  ]
+ },
+ "b1": {
+  "file": "vo-full.wav",
+  "offset": 2.15,
+  "contiguous": true,
+  "provisional": true,
+  "words": [
+   {
+    "word": "Steel",
+    "start": 0,
+    "end": 0.174
+   },
+   {
+    "word": "sinks",
+    "start": 0.174,
+    "end": 0.348
+   },
+   {
+    "word": "So",
+    "start": 0.618,
+    "end": 0.729
+   },
+   {
+    "word": "how",
+    "start": 0.729,
+    "end": 0.861
+   },
+   {
+    "word": "Let's",
+    "start": 1.131,
+    "end": 1.283
+   },
+   {
+    "word": "cut",
+    "start": 1.283,
+    "end": 1.415
+   },
+   {
+    "word": "one",
+    "start": 1.415,
+    "end": 1.547
+   },
+   {
+    "word": "open",
+    "start": 1.547,
+    "end": 1.7
+   }
+  ]
+ },
+ "b2": {
+  "file": "vo-full.wav",
+  "offset": 4,
+  "contiguous": true,
+  "provisional": true,
+  "words": [
+   {
+    "word": "Drop",
+    "start": 0,
+    "end": 0.295
+   },
+   {
+    "word": "a",
+    "start": 0.295,
+    "end": 0.468
+   },
+   {
+    "word": "steel",
+    "start": 0.468,
+    "end": 0.803
+   },
+   {
+    "word": "cube",
+    "start": 0.803,
+    "end": 1.098
+   },
+   {
+    "word": "in",
+    "start": 1.098,
+    "end": 1.312
+   },
+   {
+    "word": "water",
+    "start": 1.312,
+    "end": 1.647
+   },
+   {
+    "word": "gone",
+    "start": 1.917,
+    "end": 2.212
+   },
+   {
+    "word": "Steel",
+    "start": 2.482,
+    "end": 2.817
+   },
+   {
+    "word": "is",
+    "start": 2.817,
+    "end": 3.031
+   },
+   {
+    "word": "8×",
+    "start": 3.031,
+    "end": 3.204
+   },
+   {
+    "word": "heavier",
+    "start": 3.204,
+    "end": 3.62
+   },
+   {
+    "word": "than",
+    "start": 3.62,
+    "end": 3.915
+   },
+   {
+    "word": "water",
+    "start": 3.915,
+    "end": 4.25
+   }
+  ]
+ },
+ "b3": {
+  "file": "vo-full.wav",
+  "offset": 8.4,
+  "contiguous": true,
+  "provisional": true,
+  "words": [
+   {
+    "word": "Crush",
+    "start": 0,
+    "end": 0.5
+   },
+   {
+    "word": "this",
+    "start": 0.5,
+    "end": 0.939
+   },
+   {
+    "word": "whole",
+    "start": 0.939,
+    "end": 1.439
+   },
+   {
+    "word": "ship",
+    "start": 1.439,
+    "end": 1.878
+   },
+   {
+    "word": "into",
+    "start": 1.878,
+    "end": 2.317
+   },
+   {
+    "word": "one",
+    "start": 2.317,
+    "end": 2.696
+   },
+   {
+    "word": "solid",
+    "start": 2.696,
+    "end": 3.196
+   },
+   {
+    "word": "block",
+    "start": 3.196,
+    "end": 3.695
+   },
+   {
+    "word": "same",
+    "start": 3.865,
+    "end": 4.305
+   },
+   {
+    "word": "200,000",
+    "start": 4.305,
+    "end": 4.865
+   },
+   {
+    "word": "tons",
+    "start": 4.865,
+    "end": 5.304
+   },
+   {
+    "word": "and",
+    "start": 5.474,
+    "end": 5.853
+   },
+   {
+    "word": "down",
+    "start": 5.853,
+    "end": 6.292
+   },
+   {
+    "word": "it",
+    "start": 6.292,
+    "end": 6.611
+   },
+   {
+    "word": "goes",
+    "start": 6.611,
+    "end": 7.05
+   }
+  ]
+ },
+ "b4": {
+  "file": "vo-full.wav",
+  "offset": 15.6,
+  "contiguous": true,
+  "provisional": true,
+  "words": [
+   {
+    "word": "So",
+    "start": 0,
+    "end": 0.098
+   },
+   {
+    "word": "the",
+    "start": 0.098,
+    "end": 0.214
+   },
+   {
+    "word": "trick",
+    "start": 0.214,
+    "end": 0.367
+   },
+   {
+    "word": "isn't",
+    "start": 0.367,
+    "end": 0.502
+   },
+   {
+    "word": "the",
+    "start": 0.502,
+    "end": 0.618
+   },
+   {
+    "word": "steel",
+    "start": 0.618,
+    "end": 0.771
+   },
+   {
+    "word": "It's",
+    "start": 1.041,
+    "end": 1.158
+   },
+   {
+    "word": "the",
+    "start": 1.158,
+    "end": 1.274
+   },
+   {
+    "word": "air",
+    "start": 1.274,
+    "end": 1.39
+   },
+   {
+    "word": "spread",
+    "start": 1.66,
+    "end": 1.832
+   },
+   {
+    "word": "it",
+    "start": 1.832,
+    "end": 1.93
+   },
+   {
+    "word": "into",
+    "start": 1.93,
+    "end": 2.064
+   },
+   {
+    "word": "a",
+    "start": 2.064,
+    "end": 2.143
+   },
+   {
+    "word": "hollow",
+    "start": 2.143,
+    "end": 2.315
+   },
+   {
+    "word": "hull",
+    "start": 2.315,
+    "end": 2.45
+   }
+  ]
+ },
+ "b5": {
+  "file": "vo-full.wav",
+  "offset": 18.2,
+  "contiguous": true,
+  "provisional": true,
+  "words": [
+   {
+    "word": "lower",
+    "start": 0,
+    "end": 0.337
+   },
+   {
+    "word": "it",
+    "start": 0.337,
+    "end": 0.551
+   },
+   {
+    "word": "in",
+    "start": 0.551,
+    "end": 0.766
+   },
+   {
+    "word": "and",
+    "start": 0.936,
+    "end": 1.191
+   },
+   {
+    "word": "it",
+    "start": 1.191,
+    "end": 1.405
+   },
+   {
+    "word": "shoves",
+    "start": 1.405,
+    "end": 1.783
+   },
+   {
+    "word": "water",
+    "start": 1.783,
+    "end": 2.119
+   },
+   {
+    "word": "out",
+    "start": 2.119,
+    "end": 2.375
+   },
+   {
+    "word": "of",
+    "start": 2.375,
+    "end": 2.589
+   },
+   {
+    "word": "the",
+    "start": 2.589,
+    "end": 2.844
+   },
+   {
+    "word": "way",
+    "start": 2.844,
+    "end": 3.1
+   },
+   {
+    "word": "The",
+    "start": 3.37,
+    "end": 3.625
+   },
+   {
+    "word": "water",
+    "start": 3.625,
+    "end": 3.961
+   },
+   {
+    "word": "shoves",
+    "start": 3.961,
+    "end": 4.339
+   },
+   {
+    "word": "back",
+    "start": 4.339,
+    "end": 4.635
+   },
+   {
+    "word": "as",
+    "start": 4.805,
+    "end": 5.019
+   },
+   {
+    "word": "hard",
+    "start": 5.019,
+    "end": 5.315
+   },
+   {
+    "word": "as",
+    "start": 5.315,
+    "end": 5.53
+   },
+   {
+    "word": "the",
+    "start": 5.53,
+    "end": 5.785
+   },
+   {
+    "word": "water",
+    "start": 5.785,
+    "end": 6.122
+   },
+   {
+    "word": "it",
+    "start": 6.122,
+    "end": 6.336
+   },
+   {
+    "word": "moved",
+    "start": 6.336,
+    "end": 6.673
+   },
+   {
+    "word": "weighs",
+    "start": 6.673,
+    "end": 7.05
+   }
+  ]
+ },
+ "b6": {
+  "file": "vo-full.wav",
+  "offset": 25.4,
+  "contiguous": true,
+  "provisional": true,
+  "words": [
+   {
+    "word": "200,000",
+    "start": 0,
+    "end": 0.484
+   },
+   {
+    "word": "tons",
+    "start": 0.484,
+    "end": 0.864
+   },
+   {
+    "word": "moved",
+    "start": 0.864,
+    "end": 1.296
+   },
+   {
+    "word": "the",
+    "start": 1.566,
+    "end": 1.893
+   },
+   {
+    "word": "push",
+    "start": 1.893,
+    "end": 2.273
+   },
+   {
+    "word": "matches",
+    "start": 2.273,
+    "end": 2.809
+   },
+   {
+    "word": "the",
+    "start": 2.809,
+    "end": 3.137
+   },
+   {
+    "word": "weight",
+    "start": 3.137,
+    "end": 3.621
+   },
+   {
+    "word": "it",
+    "start": 3.891,
+    "end": 4.166
+   },
+   {
+    "word": "floats",
+    "start": 4.166,
+    "end": 4.65
+   }
+  ]
+ },
+ "b7": {
+  "file": "vo-full.wav",
+  "offset": 30.2,
+  "contiguous": true,
+  "provisional": true,
+  "words": [
+   {
+    "word": "Load",
+    "start": 0,
+    "end": 0.39
+   },
+   {
+    "word": "more",
+    "start": 0.39,
+    "end": 0.781
+   },
+   {
+    "word": "cargo",
+    "start": 0.781,
+    "end": 1.225
+   },
+   {
+    "word": "it",
+    "start": 1.395,
+    "end": 1.678
+   },
+   {
+    "word": "sits",
+    "start": 1.678,
+    "end": 2.068
+   },
+   {
+    "word": "deeper",
+    "start": 2.068,
+    "end": 2.566
+   },
+   {
+    "word": "until",
+    "start": 2.736,
+    "end": 3.179
+   },
+   {
+    "word": "the",
+    "start": 3.179,
+    "end": 3.516
+   },
+   {
+    "word": "sea",
+    "start": 3.516,
+    "end": 3.853
+   },
+   {
+    "word": "touches",
+    "start": 3.853,
+    "end": 4.404
+   },
+   {
+    "word": "this",
+    "start": 4.404,
+    "end": 4.794
+   },
+   {
+    "word": "mark",
+    "start": 4.794,
+    "end": 5.185
+   },
+   {
+    "word": "loading",
+    "start": 5.455,
+    "end": 6.006
+   },
+   {
+    "word": "stops",
+    "start": 6.006,
+    "end": 6.45
+   }
+  ]
+ },
+ "b8": {
+  "file": "vo-full.wav",
+  "offset": 36.8,
+  "contiguous": true,
+  "provisional": true,
+  "words": [
+   {
+    "word": "Rip",
+    "start": 0,
+    "end": 0.404
+   },
+   {
+    "word": "a",
+    "start": 0.404,
+    "end": 0.679
+   },
+   {
+    "word": "hole",
+    "start": 0.679,
+    "end": 1.148
+   },
+   {
+    "word": "Steel",
+    "start": 1.418,
+    "end": 1.95
+   },
+   {
+    "word": "walls",
+    "start": 1.95,
+    "end": 2.483
+   },
+   {
+    "word": "seal",
+    "start": 2.483,
+    "end": 2.952
+   },
+   {
+    "word": "one",
+    "start": 2.952,
+    "end": 3.356
+   },
+   {
+    "word": "room",
+    "start": 3.356,
+    "end": 3.824
+   },
+   {
+    "word": "it",
+    "start": 3.994,
+    "end": 4.334
+   },
+   {
+    "word": "floods",
+    "start": 4.334,
+    "end": 4.931
+   },
+   {
+    "word": "and",
+    "start": 5.101,
+    "end": 5.505
+   },
+   {
+    "word": "the",
+    "start": 5.505,
+    "end": 5.909
+   },
+   {
+    "word": "ship",
+    "start": 5.909,
+    "end": 6.378
+   },
+   {
+    "word": "stays",
+    "start": 6.378,
+    "end": 6.91
+   },
+   {
+    "word": "up",
+    "start": 6.91,
+    "end": 7.25
+   }
+  ]
+ },
+ "b9": {
+  "file": "vo-full.wav",
+  "offset": 44.2,
+  "contiguous": true,
+  "provisional": true,
+  "words": [
+   {
+    "word": "It's",
+    "start": 0,
+    "end": 0.245
+   },
+   {
+    "word": "not",
+    "start": 0.245,
+    "end": 0.489
+   },
+   {
+    "word": "about",
+    "start": 0.489,
+    "end": 0.812
+   },
+   {
+    "word": "how",
+    "start": 0.812,
+    "end": 1.056
+   },
+   {
+    "word": "heavy",
+    "start": 1.056,
+    "end": 1.379
+   },
+   {
+    "word": "it",
+    "start": 1.379,
+    "end": 1.585
+   },
+   {
+    "word": "is",
+    "start": 1.585,
+    "end": 1.79
+   },
+   {
+    "word": "It's",
+    "start": 2.06,
+    "end": 2.305
+   },
+   {
+    "word": "how",
+    "start": 2.305,
+    "end": 2.55
+   },
+   {
+    "word": "much",
+    "start": 2.55,
+    "end": 2.833
+   },
+   {
+    "word": "ocean",
+    "start": 2.833,
+    "end": 3.156
+   },
+   {
+    "word": "it",
+    "start": 3.156,
+    "end": 3.361
+   },
+   {
+    "word": "pushes",
+    "start": 3.361,
+    "end": 3.723
+   },
+   {
+    "word": "away",
+    "start": 3.723,
+    "end": 4.007
+   },
+   {
+    "word": "200,000",
+    "start": 4.277,
+    "end": 4.638
+   },
+   {
+    "word": "tons",
+    "start": 4.638,
+    "end": 4.922
+   },
+   {
+    "word": "of",
+    "start": 4.922,
+    "end": 5.127
+   },
+   {
+    "word": "steel",
+    "start": 5.127,
+    "end": 5.45
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Why doesn't a 200,000-ton steel ship sink?",
+  "topic": "A ship floats because its hollow hull pushes aside its own weight in water (Archimedes): the same steel crushed into a solid block (7.85 times denser than water) displaces far too little and sinks. Loading sinks it deeper up to the load line; watertight bulkheads keep one flooded compartment from sinking it.",
+  "voice": "ElevenLabs Jimmy (Ntx0GnBiEPjRS1PkJ0EA)",
+  "narrator": "One consistent narrator for the whole script: an American guy explaining science on Shorts, warm, punchy, curious. One take, same voice and energy from the first line to the last.",
+  "languageCode": "en-US",
+  "vocabulary": [],
+  "aliases": {},
+  "pauses": { "sentence": 0.27, "comma": 0.17, "inner": 0.1, "before": {}, "after": {} },
+  "provisional": "Word timings in words.json are estimates laid on the figure's story seconds until the one-take narration is recorded.",
+  "beats": [
+    { "id": "b0", "plan": [0.25, 2.3], "tts": "Two hundred thousand tons of steel… and it floats.", "caption": "200,000 tons of steel… and it floats." },
+    { "id": "b1", "plan": [2.4, 4.1], "tts": "Steel sinks. So how? Let's cut one open.", "caption": "Steel sinks. So how? Let's cut one open." },
+    { "id": "b2", "plan": [4.25, 8.5], "tts": "Drop a steel cube in water: gone. Steel is eight times heavier than water.", "caption": "Drop a steel cube in water: gone. Steel is 8× heavier than water." },
+    { "id": "b3", "plan": [8.65, 15.7], "tts": "Crush this whole ship into one solid block, same two hundred thousand tons, and down it goes.", "caption": "Crush this whole ship into one solid block, same 200,000 tons, and down it goes." },
+    { "id": "b4", "plan": [15.85, 18.3], "tts": "So the trick isn't the steel. It's the air: spread it into a hollow hull…", "caption": "So the trick isn't the steel. It's the air: spread it into a hollow hull…" },
+    { "id": "b5", "plan": [18.45, 25.5], "tts": "lower it in, and it shoves water out of the way. The water shoves back, as hard as the water it moved weighs.", "caption": "lower it in, and it shoves water out of the way. The water shoves back, as hard as the water it moved weighs." },
+    { "id": "b6", "plan": [25.65, 30.3], "tts": "Two hundred thousand tons moved… the push matches the weight… it floats.", "caption": "200,000 tons moved… the push matches the weight… it floats." },
+    { "id": "b7", "plan": [30.45, 36.9], "tts": "Load more cargo, it sits deeper, until the sea touches this mark: loading stops.", "caption": "Load more cargo, it sits deeper, until the sea touches this mark: loading stops." },
+    { "id": "b8", "plan": [37.05, 44.3], "tts": "Rip a hole? Steel walls seal one room, it floods, and the ship stays up.", "caption": "Rip a hole? Steel walls seal one room, it floods, and the ship stays up." },
+    { "id": "b9", "plan": [44.45, 49.9], "tts": "It's not about how heavy it is. It's how much ocean it pushes away… two hundred thousand tons of steel…", "caption": "It's not about how heavy it is. It's how much ocean it pushes away… 200,000 tons of steel…" }
+  ]
+}
